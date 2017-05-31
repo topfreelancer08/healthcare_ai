@@ -6,7 +6,7 @@ If you have not installed healthcare.ai, refer to the instructions here:
   http://healthcareai-py.readthedocs.io
 
 To run this example:
-  python3 example_simple_regression.py
+  python3 example_regression_2.py
 
 This code uses the DiabetesClinicalSampleData.csv source file.
 """
@@ -68,7 +68,7 @@ def main():
     print(original_plus_predictions_and_factors.head())
 
     # Save your predictions. You can save predictions to a csv or database. Examples are shown below.
-    # Please note that you will likely only need one of these  output types. Feel free to delete the others.
+    # Please note that you will likely only need one of these output types. Feel free to delete the others.
 
     # Save results to csv
     predictions.to_csv('ClinicalPredictions.csv')
